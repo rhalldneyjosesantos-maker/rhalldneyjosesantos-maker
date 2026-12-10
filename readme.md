@@ -52,5 +52,3 @@ Java, Python e SQL.
 - [controle-entregas-python](https://github.com/rhalldneyjosesantos-maker/controle-entregas-python) — controle de entregas em Python, com os dados salvos em CSV.
 - [dio-spring-boot-learning-track](https://github.com/rhalldneyjosesantos-maker/dio-spring-boot-learning-track) — trilha de aprendizado Spring Boot da DIO.
 - [lab-padroes-projeto-spring](https://github.com/rhalldneyjosesantos-maker/lab-padroes-projeto-spring) — padrões de projeto com Spring, no lab da DIO.
-- [Jogo-da-Forca](https://github.com/rhalldneyjosesantos-maker/Jogo-da-Forca) — projeto do jogo da forca, em início.
-- [uc4-exercicios-python](https://github.com/rhalldneyjosesantos-maker/uc4-exercicios-python) — exercícios de Python da UC4, de condicionais.
